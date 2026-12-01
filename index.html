@@ -697,6 +697,8 @@ section[id]{scroll-margin-top:74px}
 .quote small{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.08em;color:var(--green)}
 .quote small::before{content:'● '}
 .convite h4{font-size:26px;letter-spacing:-.03em;margin:44px 0 20px}
+.convite .btn.convite-cta{width:min(100%,420px);min-height:68px;justify-content:center;padding:18px clamp(16px,5vw,34px);font-size:clamp(17px,2.4vw,21px);line-height:1.25;text-align:center;white-space:normal}
+.convite-cta .i{flex-shrink:0}
 footer{background:var(--night);color:#a3a9b2;padding:44px 0}
 footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
 footer .brand{color:#fff}
@@ -798,7 +800,6 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
   .link{display:inline-block;padding:10px 0 4px}
   .btn{white-space:normal;text-align:center;justify-content:center}
   .btn.lg{max-width:100%}
-  #convite .btn.lg{width:100%}
   .bigcta{font-size:18px;padding:18px 22px;gap:10px}
   .bigcta svg{width:20px;height:20px}
   .switch{flex-wrap:wrap;justify-content:center;border-radius:22px;max-width:100%}
@@ -1458,7 +1459,7 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
       <hr><small>A Rede Pet Care ajuda você a ser essa opção.</small>
     </div>
     <h4 class="rv">Faça parte desta revolução!</h4>
-    <a class="btn lg rv magnet" href="https://app.redepetcare.com.br/auth">Cadastrar-se agora mesmo <svg class="i" data-i="arrow"></svg></a>
+    <a class="btn lg rv magnet convite-cta" href="https://app.redepetcare.com.br/auth"><span>Comece grátis agora mesmo</span><svg class="i" data-i="arrow" aria-hidden="true"></svg></a>
   </div>
 </section>
 

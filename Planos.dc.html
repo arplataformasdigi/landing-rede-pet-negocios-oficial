@@ -37,7 +37,9 @@ src="https://www.facebook.com/tr?id=27730075730006312&ev=PageView&noscript=1"
   a{color:oklch(0.32 0.055 158);text-decoration:none}
   a:hover{color:oklch(0.55 0.11 162)}
   html,body{overflow-x:hidden}
-  .p-pro{max-width:420px;margin:36px auto 0;padding:clamp(18px,5vw,28px);text-align:left;color:#101b31;background:linear-gradient(150deg,#f7f2ff,#fff);border:1px solid #009c49;border-radius:24px}
+  .p-plan-grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:24px;align-items:start;margin-top:36px}
+  .p-unit{min-width:0;display:grid;gap:24px}
+  .p-pro{min-width:0;padding:clamp(18px,5vw,28px);text-align:left;color:#101b31;background:linear-gradient(150deg,#f7f2ff,#fff);border:1px solid #009c49;border-radius:24px}
   .p-pro h3{font-size:1.25rem;color:#8224df}
   .p-pro-subtitle,.p-pro-list{font-size:.875rem;color:#394760}
   .p-pro-price{margin-top:14px;padding:12px 16px;border:1px solid #e3e7f0;border-radius:16px;background:#fff}
@@ -52,7 +54,9 @@ src="https://www.facebook.com/tr?id=27730075730006312&ev=PageView&noscript=1"
   .p-pro-cta:hover{background:#30354b}
   #planos,#mensais{scroll-margin-top:80px}
   html{scroll-behavior:smooth}
+  .p-table{overflow-x:auto}
   .p-table>div{min-width:720px}
+  .p-sec h1,.p-sec h2{overflow-wrap:anywhere}
   @media (max-width:860px){
     .p-head{flex-wrap:wrap;padding:14px 20px!important;row-gap:10px!important}
     .p-nav{order:3;width:100%;overflow-x:auto;gap:22px!important;padding:4px 0 2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
@@ -60,16 +64,18 @@ src="https://www.facebook.com/tr?id=27730075730006312&ev=PageView&noscript=1"
     .p-nav a{white-space:nowrap;padding:6px 0}
     .p-sec{padding-left:20px!important;padding-right:20px!important}
     .p-eco{grid-template-columns:1fr!important}
-    .p-unit{grid-template-columns:1fr!important;gap:24px!important}
+    #planos,#mensais{scroll-margin-top:115px}
+    .p-plan-grid{grid-template-columns:minmax(0,1fr);max-width:600px;margin-inline:auto}
     .p-eco-card{padding:24px!important}
     .p-cmp{grid-template-columns:1fr!important;gap:24px!important;padding:24px!important}
-    .p-table{overflow-x:auto!important;-webkit-overflow-scrolling:touch}
   }
   @media (max-width:560px){
     .p-sec{padding-top:64px!important;padding-bottom:64px!important}
-    .p-ctas a{width:100%;justify-content:center;text-align:center}
     .p-checks{grid-template-columns:1fr!important}
     .p-unit{padding:24px 20px!important}
+    .p-head{column-gap:12px!important}
+    .p-head>a:last-child{padding-inline:14px!important}
+    .p-flinks{min-width:0}
     .p-mods{grid-template-columns:1fr!important}
     .p-quote{padding:26px 22px!important}
     .p-sec a[href*="app.redepetcare"]{max-width:100%;justify-content:center;text-align:center}
@@ -100,74 +106,73 @@ src="https://www.facebook.com/tr?id=27730075730006312&ev=PageView&noscript=1"
     <span style="display:inline-flex;align-items:center;gap:8px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-2);border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:100px;">Soluções para o setor pet</span>
     <h1 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(36px,5.2vw,58px);line-height:1.08;letter-spacing:-0.03em;margin:28px 0 0;text-wrap:pretty;">Como <span style="background:var(--lime);padding:0 8px;border-radius:4px;">aumentar o faturamento</span> do seu caixa <span style="background:#FFA033;padding:0 8px;border-radius:4px;">investindo menos</span>.</h1>
     <p style="font-size:16.5px;line-height:1.65;color:var(--ink-2);max-width:600px;margin:26px auto 0;">O seu negócio pet merece ferramentas exclusivas! Acesse recursos feitos para o mercado pet. O tutor paga diretamente ao seu estabelecimento.</p>
-    <div class="p-ctas" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:38px;">
-      <a href="https://app.redepetcare.com.br/auth" style="display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);font-weight:600;font-size:15px;padding:15px 28px;border-radius:100px;transition:transform .2s;" style-hover="transform:translateY(-2px)">Começar a lucrar mais agora <span>→</span></a>
-    </div>
   </section>
 
   <section id="mensais" class="p-sec" style="background:oklch(0.12 0.012 265);color:var(--on-dark);padding:100px 40px;text-align:center;border-bottom:1px solid var(--card-line);">
     <div style="max-width:1000px;margin:0 auto;">
-      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(30px,4.4vw,48px);line-height:1.1;letter-spacing:-0.02em;">Comece grátis</h2>
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(30px,4.4vw,48px);line-height:1.1;letter-spacing:-0.02em;">Comece grátis agora mesmo!</h2>
 
-      <article class="p-pro" aria-labelledby="plano-pro">
-        <h3 id="plano-pro">Pro</h3>
-        <p class="p-pro-subtitle">Acesso gratuito</p>
-        <div class="p-pro-price">
-          <strong>R$ 0,00</strong>
-          <span>por mês</span>
-        </div>
-        <p class="p-pro-grace">15 dias de taxa zero</p>
-        <ul class="p-pro-list" role="list">
-          <li><span class="p-pro-check" aria-hidden="true">✓</span>1 unidade inclusa · adicional R$ 29,90 por criação</li>
-          <li><span class="p-pro-check" aria-hidden="true">✓</span>Tutores e Agendamentos ilimitados</li>
-          <li><span class="p-pro-check" aria-hidden="true">✓</span>Petshop: Até 500 produtos por unidade</li>
-          <li><span class="p-pro-check" aria-hidden="true">✓</span>Farmácia / Hospedagem ilimitada</li>
-          <li><span class="p-pro-check" aria-hidden="true">✓</span>2 Motores de Crescimento (Rede + Base)</li>
-        </ul>
-        <ul class="p-pro-list p-pro-details" role="list">
-          <li>7% por venda após a carência</li>
-          <li>30 usuários do sistema</li>
-        </ul>
-        <a class="p-pro-cta" href="https://app.redepetcare.com.br/auth">Criar conta grátis</a>
-      </article>
-
-      <div class="p-unit" style="margin-top:32px;background:var(--card);border:1px solid var(--card-line);border-radius:22px;padding:32px;text-align:left;display:grid;grid-template-columns:1fr 1.35fr;gap:32px;align-items:center;">
-        <div>
-          <span style="display:inline-flex;align-items:center;gap:8px;font-family:'Space Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink);background:var(--lime);padding:6px 12px;border-radius:100px;">O que é uma unidade?</span>
-          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-0.01em;margin-top:18px;color:var(--on-dark);">1 unidade = 1 negócio.</h3>
-          <p style="font-size:14.5px;line-height:1.6;color:var(--on-dark-2);margin-top:12px;">Uma unidade é uma empresa com <strong style="color:var(--on-dark);">endereço e CNPJ próprios</strong>, composta por 3 módulos: agendamento, petshop e farmácia.</p>
-          <p style="font-size:14.5px;line-height:1.6;color:var(--on-dark-2);margin-top:12px;">Cada plano já vem com uma quantidade de unidades inclusas para você configurar desde o início. Precisa de mais? Adicione novas unidades por <strong style="color:var(--on-dark);">R$ 29,90 por criação</strong>.</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
-            <span style="font-family:'Space Mono',monospace;font-size:11.5px;color:oklch(0.74 0.16 300);border:1px solid oklch(0.74 0.16 300 / 0.5);padding:6px 12px;border-radius:100px;">Pro · 1 unidade</span>
+      <div class="p-plan-grid">
+        <article class="p-pro" aria-labelledby="plano-pro">
+          <h3 id="plano-pro">Pro</h3>
+          <p class="p-pro-subtitle">Acesso gratuito</p>
+          <div class="p-pro-price">
+            <strong>R$ 0,00</strong>
+            <span>por mês</span>
           </div>
-        </div>
-        <div style="border:1px dashed oklch(0.45 0.012 265);border-radius:18px;padding:22px;background:oklch(0.17 0.012 265);">
-          <div style="display:flex;align-items:center;gap:14px;">
-            <span style="width:46px;height:46px;border-radius:12px;background:var(--lime);display:grid;place-items:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span>
-            <div>
-              <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;color:var(--on-dark);">Unidade · Seu negócio pet</p>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">
-                <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--on-dark-2);background:var(--card);border:1px solid var(--card-line);padding:4px 10px;border-radius:100px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Endereço</span>
-                <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--on-dark-2);background:var(--card);border:1px solid var(--card-line);padding:4px 10px;border-radius:100px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>CNPJ</span>
+          <p class="p-pro-grace">15 dias de taxa zero</p>
+          <ul class="p-pro-list" role="list">
+            <li><span class="p-pro-check" aria-hidden="true">✓</span>1 unidade inclusa · adicional R$ 29,90 por criação</li>
+            <li><span class="p-pro-check" aria-hidden="true">✓</span>Tutores e Agendamentos ilimitados</li>
+            <li><span class="p-pro-check" aria-hidden="true">✓</span>Petshop: Até 500 produtos por unidade</li>
+            <li><span class="p-pro-check" aria-hidden="true">✓</span>Farmácia / Hospedagem ilimitada</li>
+            <li><span class="p-pro-check" aria-hidden="true">✓</span>2 Motores de Crescimento (Rede + Base)</li>
+          </ul>
+          <ul class="p-pro-list p-pro-details" role="list">
+            <li>7% por venda após a carência</li>
+            <li>30 usuários do sistema</li>
+          </ul>
+          <a class="p-pro-cta" href="https://app.redepetcare.com.br/auth">Criar conta grátis</a>
+        </article>
+
+        <div class="p-unit" style="background:var(--card);border:1px solid var(--card-line);border-radius:22px;padding:32px;text-align:left;">
+          <div>
+            <span style="display:inline-flex;align-items:center;gap:8px;font-family:'Space Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink);background:var(--lime);padding:6px 12px;border-radius:100px;">O que é uma unidade?</span>
+            <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-0.01em;margin-top:18px;color:var(--on-dark);">1 unidade = 1 negócio.</h3>
+            <p style="font-size:14.5px;line-height:1.6;color:var(--on-dark-2);margin-top:12px;">Uma unidade é uma empresa com <strong style="color:var(--on-dark);">endereço e CNPJ próprios</strong>, composta por 3 módulos: agendamento, petshop e farmácia.</p>
+            <p style="font-size:14.5px;line-height:1.6;color:var(--on-dark-2);margin-top:12px;">Cada plano já vem com uma quantidade de unidades inclusas para você configurar desde o início. Precisa de mais? Adicione novas unidades por <strong style="color:var(--on-dark);">R$ 29,90 por criação</strong>.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+              <span style="font-family:'Space Mono',monospace;font-size:11.5px;color:oklch(0.74 0.16 300);border:1px solid oklch(0.74 0.16 300 / 0.5);padding:6px 12px;border-radius:100px;">Pro · 1 unidade</span>
+            </div>
+          </div>
+          <div style="border:1px dashed oklch(0.45 0.012 265);border-radius:18px;padding:22px;background:oklch(0.17 0.012 265);">
+            <div style="display:flex;align-items:center;gap:14px;">
+              <span style="width:46px;height:46px;border-radius:12px;background:var(--lime);display:grid;place-items:center;flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span>
+              <div>
+                <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;color:var(--on-dark);">Unidade · Seu negócio pet</p>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--on-dark-2);background:var(--card);border:1px solid var(--card-line);padding:4px 10px;border-radius:100px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Endereço</span>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--on-dark-2);background:var(--card);border:1px solid var(--card-line);padding:4px 10px;border-radius:100px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>CNPJ</span>
+                </div>
               </div>
             </div>
-          </div>
-          <div style="width:1px;height:20px;background:oklch(0.45 0.012 265);margin:12px 0 12px 23px;"></div>
-          <div class="p-mods" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
-            <div style="background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:16px;">
-              <span style="width:36px;height:36px;border-radius:10px;background:oklch(0.9 0.16 122 / 0.14);display:grid;place-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
-              <p style="font-family:'Space Mono',monospace;font-size:10px;color:var(--on-dark-3);margin-top:12px;">MÓDULO 01</p>
-              <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;color:var(--on-dark);margin-top:2px;">Agendamento</p>
-            </div>
-            <div style="background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:16px;">
-              <span style="width:36px;height:36px;border-radius:10px;background:oklch(0.9 0.16 122 / 0.14);display:grid;place-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
-              <p style="font-family:'Space Mono',monospace;font-size:10px;color:var(--on-dark-3);margin-top:12px;">MÓDULO 02</p>
-              <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;color:var(--on-dark);margin-top:2px;">Petshop</p>
-            </div>
-            <div style="background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:16px;">
-              <span style="width:36px;height:36px;border-radius:10px;background:oklch(0.9 0.16 122 / 0.14);display:grid;place-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></span>
-              <p style="font-family:'Space Mono',monospace;font-size:10px;color:var(--on-dark-3);margin-top:12px;">MÓDULO 03</p>
-              <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;color:var(--on-dark);margin-top:2px;">Farmácia</p>
+            <div style="width:1px;height:20px;background:oklch(0.45 0.012 265);margin:12px 0 12px 23px;"></div>
+            <div class="p-mods" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,112px),1fr));gap:10px;">
+              <div style="background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:16px;">
+                <span style="width:36px;height:36px;border-radius:10px;background:oklch(0.9 0.16 122 / 0.14);display:grid;place-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+                <p style="font-family:'Space Mono',monospace;font-size:10px;color:var(--on-dark-3);margin-top:12px;">MÓDULO 01</p>
+                <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;color:var(--on-dark);margin-top:2px;">Agendamento</p>
+              </div>
+              <div style="background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:16px;">
+                <span style="width:36px;height:36px;border-radius:10px;background:oklch(0.9 0.16 122 / 0.14);display:grid;place-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+                <p style="font-family:'Space Mono',monospace;font-size:10px;color:var(--on-dark-3);margin-top:12px;">MÓDULO 02</p>
+                <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;color:var(--on-dark);margin-top:2px;">Petshop</p>
+              </div>
+              <div style="background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:16px;">
+                <span style="width:36px;height:36px;border-radius:10px;background:oklch(0.9 0.16 122 / 0.14);display:grid;place-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></span>
+                <p style="font-family:'Space Mono',monospace;font-size:10px;color:var(--on-dark-3);margin-top:12px;">MÓDULO 03</p>
+                <p style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;color:var(--on-dark);margin-top:2px;">Farmácia</p>
+              </div>
             </div>
           </div>
         </div>
@@ -189,8 +194,6 @@ src="https://www.facebook.com/tr?id=27730075730006312&ev=PageView&noscript=1"
           <p style="font-size:14.5px;line-height:1.6;color:var(--ink-2);margin-top:14px;">Na Rede Pet Care, o investimento se transforma em duas vantagens concretas: uma plataforma completa de gestão e acesso a uma base de tutores prontos para agendar, cotar e comprar.</p>
         </div>
         <div class="p-checks" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-          <div style="display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--ink-2);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--emerald)" stroke-width="2.6" style="flex-shrink:0;"><path d="M20 6L9 17l-5-5"></path></svg>Acesso a uma base de tutores</div>
-          <div style="display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--ink-2);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--emerald)" stroke-width="2.6" style="flex-shrink:0;"><path d="M20 6L9 17l-5-5"></path></svg>Sem investir em anúncios para ser encontrado</div>
           <div style="display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--ink-2);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--emerald)" stroke-width="2.6" style="flex-shrink:0;"><path d="M20 6L9 17l-5-5"></path></svg>Sem criar e manter sistema próprio</div>
           <div style="display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--ink-2);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--emerald)" stroke-width="2.6" style="flex-shrink:0;"><path d="M20 6L9 17l-5-5"></path></svg>Sem gastos com infraestrutura</div>
           <div style="display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--ink-2);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--emerald)" stroke-width="2.6" style="flex-shrink:0;"><path d="M20 6L9 17l-5-5"></path></svg>Sem equipe interna de suporte técnico</div>
@@ -198,7 +201,7 @@ src="https://www.facebook.com/tr?id=27730075730006312&ev=PageView&noscript=1"
         </div>
       </div>
 
-      <div style="background:#fff;border:1px solid var(--line);border-radius:18px;margin-top:24px;overflow:hidden;" class="p-table">
+      <div style="background:#fff;border:1px solid var(--line);border-radius:18px;margin-top:24px;" class="p-table" role="region" aria-label="Tabela comparativa de taxas e mensalidades" tabindex="0">
         <div style="display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr;font-family:'Space Mono',monospace;font-size:11.5px;letter-spacing:0.03em;text-transform:uppercase;color:var(--ink-3);border-bottom:1px solid var(--line);">
           <div style="padding:16px 20px;">Critério</div>
           <div style="padding:16px 14px;background:var(--lime-soft);color:var(--forest);font-weight:700;">Rede Pet Care</div>

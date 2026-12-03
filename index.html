@@ -152,31 +152,6 @@ section[id]{scroll-margin-top:74px}
 .benefit:hover{background:rgba(198,239,106,.08)}
 .benefit svg{color:var(--lime)}
 
-/* ---------- desafios ---------- */
-.switch{display:inline-flex;position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:5px;margin-top:30px}
-.switch button{position:relative;z-index:1;padding:10px 20px;font-weight:600;font-size:14px;border-radius:999px;transition:color .3s}
-.switch .pill{position:absolute;top:5px;left:5px;border-radius:999px;background:var(--ink);transition:transform .45s cubic-bezier(.2,.8,.2,1),width .45s}
-.switch button.on{color:#fff}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
-.duo>div{border-radius:28px;padding:40px;transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.2,1),filter .5s}
-.duo.focus-a .b,.duo.focus-b .a{opacity:.35;transform:scale(.97);filter:saturate(.3)}
-.duo .a{background:var(--bg2);border:1px solid var(--line)}
-.duo .b{background:var(--ink);color:#fff}
-.duo h3{font-size:26px;letter-spacing:-.03em;margin-bottom:22px;display:flex;align-items:center;gap:12px}
-.duo h3 em{font-style:normal;width:40px;height:40px;border-radius:12px;display:grid;place-items:center}
-.duo .a h3 em{background:var(--red-soft);color:var(--red)}
-.duo .b h3 em{background:rgba(198,239,106,.15);color:var(--lime)}
-.item{display:flex;gap:14px;padding:18px 20px;border-radius:18px;margin-bottom:12px;font-size:15px;line-height:1.55}
-.a .item{background:var(--paper);border:1px solid var(--line);color:#444}
-.a .item b{color:var(--red)}
-.b .item{background:var(--ink2);color:#a9b0b9}
-.b .item b{color:#fff}
-.item svg{margin-top:2px}
-.a .item svg{color:var(--red)}
-.b .item svg{color:var(--lime)}
-.b .item.key{background:rgba(30,138,94,.2);border:1px solid rgba(198,239,106,.3);color:#cfd6c6;font-style:italic}
-.b .item.key b{color:var(--lime);font-style:normal;display:block;margin-bottom:4px}
-
 /* ---------- tutores ---------- */
 .tutores{background:var(--bg2)}
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
@@ -737,7 +712,7 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
   .mapbox{height:440px}
   .mapcard{padding:28px 18px}
   .benefits{grid-template-columns:1fr 1fr}
-  .duo,.appgrid,.biz,.eng,.vs,.dgrid,.dgrid2{grid-template-columns:1fr}
+  .appgrid,.biz,.eng,.vs,.dgrid,.dgrid2{grid-template-columns:1fr}
   .appgrid>*,.biz>*,.eng>*{min-width:0}
   .cards3,.nots,.hi3,.lists{grid-template-columns:1fr}
   .mais{grid-template-columns:1fr 1fr}
@@ -772,7 +747,6 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
 @media (max-width:560px){
   .brand{white-space:nowrap;font-size:17px}
   header.top .btn{padding:10px 16px;font-size:13px;white-space:nowrap}
-  .switch button{padding:8px 11px;font-size:12.5px}
   .dk b{font-size:21px}
   .dk{padding:14px}
   .dk5 b{font-size:18px;white-space:normal}
@@ -802,10 +776,8 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
   .btn.lg{max-width:100%}
   .bigcta{font-size:18px;padding:18px 22px;gap:10px}
   .bigcta svg{width:20px;height:20px}
-  .switch{flex-wrap:wrap;justify-content:center;border-radius:22px;max-width:100%}
   .hub{grid-template-columns:1fr 1fr}
   .hub .pt{padding:11px 12px;font-size:14px;gap:8px}
-  .duo>div{padding:26px 20px}
   .item{padding:16px}
   .frag{padding:32px 20px}
   .lst,.card{padding:24px}
@@ -827,7 +799,6 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
   header.top .btn{padding:9px 13px;font-size:12.5px}
   .hact{gap:8px}
   .burger{width:38px;height:38px}
-  .switch button{padding:8px 9px;font-size:12px}
   .hub .pt{font-size:13px;padding:10px}
   .mini{padding:16px}
   .kpis{gap:8px}
@@ -1089,32 +1060,6 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
       <div class="rv"><b data-count="60" data-suf="%">0%</b><span>Redução em custos de marketing</span></div>
       <div class="rv" style="--d:1"><b data-count="3" data-suf="x">0x</b><span>Mais visibilidade local</span></div>
       <div class="rv" style="--d:2"><b data-count="24" data-suf="/7">0/7</b><span>Fluxo contínuo de novos tutores</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= DESAFIOS x SOLUÇÃO ================= -->
-<section class="pad" id="desafios">
-  <div class="container center">
-    <h2 class="h2 rv">Da fragmentação à força da rede<br>para negócios locais</h2>
-    <div class="switch rv" id="duoSwitch">
-      <span class="pill"></span>
-      <button data-f="">Visão geral</button><button data-f="focus-a">Sem a rede</button><button data-f="focus-b">Com a Rede Pet Care</button>
-    </div>
-    <div class="duo" id="duo" style="text-align:left">
-      <div class="a rv tilt spot">
-        <h3><em><svg class="i" data-i="alert"></svg></em>Desafios do Setor Pet</h3>
-        <div class="item"><svg class="i" data-i="xc"></svg><div><b>Tutores buscam praticidade:</b> Se não te encontram fácil, eles certamente vão procurar em outro lugar. Coloque o seu negócio pet ao alcance de todos da sua cidade ou região.</div></div>
-        <div class="item"><svg class="i" data-i="xc"></svg><div><b>Os custos com marketing digital:</b> Se os custos para você podem ser altos, para os grandes players do mercado isso não é um fator relevante. Enquanto você perde margem, eles se mantêm fortes.</div></div>
-        <div class="item"><svg class="i" data-i="xc"></svg><div><b>Visibilidade limitada:</b> Muitos negócios sentem o peso de perder clientes por falta de estratégias. Com o novo formato de resposta por IA nos mecanismos de busca como Google, seu site perde cada vez mais a chance de ser encontrado.</div></div>
-      </div>
-      <div class="b rv tilt spot" style="--d:1">
-        <h3><em><svg class="i" data-i="sparkle"></svg></em>Nossa Solução</h3>
-        <div class="item"><svg class="i" data-i="checkc"></svg><div><b>As principais ferramentas utilizadas pelos gigantes do Mercado Pet.</b> À medida que novos negócios participam da rede, ampliamos nossa divulgação para atrair tutores locais e fortalecer o ecossistema pet de cada região.</div></div>
-        <div class="item"><svg class="i" data-i="checkc"></svg><div><b>Você não precisa depender da base para começar.</b> Com seu link exclusivo, você oferece aos seus próprios clientes que chegam através do seu WhatsApp, site ou redes sociais a possibilidade de agendar, comprar produtos ou solicitar orçamentos diretamente com você.</div></div>
-        <div class="item"><svg class="i" data-i="checkc"></svg><div><b>Seu negócio não é apenas mais uma opção,</b> mas uma peça fundamental de uma rede poderosa e interconectada.</div></div>
-        <div class="item key"><svg class="i" data-i="bolt"></svg><div><b>E o mais importante!</b>"Entendemos o seu esforço para oferecer o melhor cuidado. Queremos que você se concentre nisso, enquanto nossa plataforma trabalha para trazer os clientes até você."</div></div>
-      </div>
     </div>
   </div>
 </section>
@@ -1618,20 +1563,6 @@ onView($('#typed'), el => {
     } else { n.classList.add('w'); n.style.setProperty('--i', wi++); }
   });
   setTimeout(() => h1.querySelectorAll('.hl').forEach(h => h.classList.add('in')), 60);
-})();
-
-/* ================= DESAFIOS: seletor ================= */
-(() => {
-  const sw = $('#duoSwitch'), pill = $('.pill', sw), duo = $('#duo'), bts = $$('button', sw);
-  const set = b => {
-    bts.forEach(x => x.classList.toggle('on', x === b));
-    pill.style.width = b.offsetWidth + 'px'; pill.style.height = b.offsetHeight + 'px';
-    pill.style.transform = `translate(${b.offsetLeft - 5}px,${b.offsetTop - 5}px)`;
-    duo.classList.remove('focus-a', 'focus-b'); if (b.dataset.f) duo.classList.add(b.dataset.f);
-  };
-  bts.forEach(b => b.addEventListener('click', () => set(b)));
-  const init = () => set(bts.find(b => b.classList.contains('on')) || bts[0]);
-  init(); addEventListener('resize', init); document.fonts && document.fonts.ready.then(init);
 })();
 
 /* ================= FIM DA FRAGMENTAÇÃO ================= */

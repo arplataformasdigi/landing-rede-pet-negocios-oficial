@@ -322,6 +322,8 @@ section[id]{scroll-margin-top:74px}
 /* ---------- agendamentos ---------- */
 .agsec{background:var(--paper)}
 .agsec .pv-row>*{min-width:0}
+.pv-txt>.ag-try{text-wrap:balance;font-size:18px;font-weight:700;line-height:1.75;color:var(--ink)}
+.ag-try span{background:var(--lime);border-radius:6px;padding:4px 9px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .pv-txt .ag-tabs{gap:0;margin-top:24px;border-top:1px solid var(--line)}
 .pv-txt .ag-tabs li{display:block;border-bottom:1px solid var(--line)}
 .ag-tabs button{display:flex;align-items:center;gap:12px;width:100%;padding:15px 0;text-align:left;font-size:17px;font-weight:700;letter-spacing:-.01em;color:var(--muted);transition:color .2s}
@@ -378,11 +380,6 @@ section[id]{scroll-margin-top:74px}
 .ag-sheet>div{width:100%;background:#fff;border-radius:22px 22px 0 0;padding:20px 18px 22px;animation:agup .35s cubic-bezier(.2,.8,.2,1)}
 @keyframes agup{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
 .ag-sheet h4{font-size:18px;letter-spacing:-.02em}
-.ag-sheet p{color:var(--muted);font-size:13.5px}
-.ag-pts{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 12px}
-.ag-pts i{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--bg2);color:var(--muted2)}
-.ag-pts i.on{background:var(--lime);color:var(--ink)}
-.ag-pts i svg{width:18px;height:18px}
 .ag-prize{display:flex;align-items:center;gap:11px;background:var(--lime-soft);border-radius:14px;padding:12px;margin:14px 0}
 .ag-prize svg{color:var(--green-d)}
 .ag-prize small{display:block;font-size:12.5px;color:#3c4148}
@@ -1312,7 +1309,7 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
     <div class="pv-row">
       <div class="pv-txt rv">
         <h3>Agendamentos inteligentes</h3>
-        <p>Faça um agendamento de teste e veja o que o seu cliente vê.</p>
+        <p class="ag-try"><span>Faça um agendamento de teste e veja o que o seu cliente vê.</span></p>
         <ul class="ag-tabs" id="agTabs">
           <li class="on"><button type="button" aria-pressed="true"><svg class="i" data-i="dollar" aria-hidden="true"></svg>Preço por horário e porte</button><p>Você define quanto custa cada porte e cada horário. O tutor já vê o valor certo, sem precisar perguntar.</p></li>
           <li><button type="button" aria-pressed="false"><svg class="i" data-i="heart" aria-hidden="true"></svg>Agendamento por plano de saúde</button><p>Informe os planos que você aceita. O tutor que já tem convênio encontra você e agenda por ele.</p></li>
@@ -1400,8 +1397,6 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
           <div class="ag-sheet" id="agSheet" role="dialog" aria-labelledby="agSheetT" hidden>
             <div>
               <h4 id="agSheetT">Seus pontos</h4>
-              <p>Você tem 7 de 10. Faltam só 3!</p>
-              <div class="ag-pts" aria-hidden="true"><i class="on"><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i class="on"><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i class="on"><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i class="on"><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i class="on"><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i class="on"><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i class="on"><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i><svg class="i" data-i="paw" aria-hidden="true"></svg></i><i><svg class="i" data-i="paw" aria-hidden="true"></svg></i></div>
               <div class="ag-prize"><svg class="i" data-i="gift" aria-hidden="true"></svg><div><small>Ao completar 10 pontos, você ganha</small><b>1 banho grátis</b></div></div>
               <button type="button" class="ag-close" id="agClose">Fechar</button>
             </div>

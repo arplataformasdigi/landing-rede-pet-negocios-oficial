@@ -100,13 +100,13 @@ A Plataforma pode alterar, suspender ou descontinuar qualquer ferramenta a qualq
 8.1. **Planos de Negócios Pet**: o acesso da conta administradora à Plataforma se dá por um dos dois planos abaixo. O plano Pro não tem mensalidade; o plano Premium é cobrado por assinatura mensal recorrente, paga por cartão de crédito e processada por processador de pagamento terceirizado (Asaas). Um único plano por conta vale para todas as unidades da rede. Planos oferecidos nesta data:
 
 - **Pro** — sem mensalidade (R$ 0,00), com taxa de intermediação de 9,5% (1 unidade incluída);
-- **Premium** — R$ 59,00 por mês, com taxa de intermediação de 7%.
+- **Premium** — R$ 59,00 por mês, com taxa de intermediação de 7% (1 unidade incluída).
 
 Os planos se diferenciam ainda por limites de usuários e de produtos e por recursos exclusivos, indicados na tela de assinatura. Os valores vigentes são sempre os exibidos na Plataforma no momento da contratação.
 
 **Carência de taxa zero.** A partir da contratação, a taxa de intermediação da cláusula 8.2 não incide durante **15 (quinze) dias**, em ambos os planos.
 
-8.1.1. **Unidades incluídas e unidades adicionais.** Cada plano inclui um número determinado de unidades, indicado na própria Plataforma no momento da contratação. No plano Pro está incluída **1 (uma) unidade**. É permitido criar unidades além das incluídas, mediante **cobrança única de R$ 29,90 por criação de cada unidade excedente**, informada ao Administrador antes da criação de cada unidade e cobrada por boleto/Pix nos mesmos cortes dos dias 10, 20 e 30 previstos na cláusula 8.2.
+8.1.1. **Unidades incluídas e unidades adicionais.** Cada plano inclui um número determinado de unidades, indicado na própria Plataforma no momento da contratação. Nos planos Pro e Premium está incluída **1 (uma) unidade**. É permitido criar unidades além das incluídas, mediante **cobrança única de R$ 29,90 por criação de cada unidade excedente**, informada ao Administrador antes da criação de cada unidade e cobrada por boleto/Pix nos mesmos cortes dos dias 10, 20 e 30 previstos na cláusula 8.2.
 
 A cobrança por unidade adicional é **única, devida no ato da criação da unidade**, e não se repete mensalmente. A exclusão posterior da unidade **não gera devolução** do valor, e a criação de nova unidade excedente gera nova cobrança.
 

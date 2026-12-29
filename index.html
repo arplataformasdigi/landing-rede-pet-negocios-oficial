@@ -661,6 +661,44 @@ section[id]{scroll-margin-top:74px}
 .mkend .btn{background:var(--lime);color:var(--ink);flex:none}
 @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 
+/* ---------- comece grátis ---------- */
+.gratis{background:var(--night);overflow:hidden}
+.gr-grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:24px;align-items:stretch;margin-top:44px}
+.gr-plan{display:flex;flex-direction:column;background:var(--paper);color:var(--ink);border-radius:26px;padding:34px}
+.gr-plan h3{font-size:26px;letter-spacing:-.03em;line-height:1.1}
+.gr-plan>p{color:var(--muted);font-size:15px;margin-top:4px}
+.gr-price{display:flex;align-items:baseline;gap:8px;margin-top:20px}
+.gr-price b{font-size:48px;letter-spacing:-.045em;line-height:1}
+.gr-price span{color:var(--muted);font-size:15px}
+.gr-plan .gr-grace{align-self:flex-start;margin-top:16px;background:var(--lime-soft);color:var(--green-d);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.gr-list{list-style:none;display:grid;gap:11px;margin-top:22px;font-size:15px;line-height:1.4}
+.gr-list li{display:flex;gap:10px}
+.gr-list .i{width:18px;height:18px;margin-top:1px;color:var(--green)}
+.gr-terms{list-style:none;display:grid;gap:6px;margin:20px 0 26px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;font-weight:700}
+.gr-plan .btn{margin-top:auto;justify-content:center}
+.gr-unit{display:flex;flex-direction:column;background:rgba(255,255,255,.05);border:1px solid var(--line-d);border-radius:26px;padding:34px}
+.gr-unit h3{font-size:26px;letter-spacing:-.03em;line-height:1.1}
+.gr-unit>p{color:#a3a9b2;font-size:15.5px;line-height:1.6;margin-top:14px}
+.gr-unit>p b{color:#fff}
+.gr-biz{flex:1;display:flex;flex-direction:column;margin-top:26px;border:1px dashed rgba(255,255,255,.22);border-radius:20px;padding:22px}
+.gr-top{display:flex;align-items:center;gap:14px;line-height:1.35}
+.gr-top>span{width:46px;height:46px;border-radius:14px;background:var(--lime);color:var(--ink);display:grid;place-items:center;flex:none}
+.gr-top b{display:block;font-size:17px}
+.gr-top small{color:#a3a9b2;font-size:14px}
+.gr-mods{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.gr-mods div{display:flex;flex-direction:column;justify-content:center;gap:12px;background:rgba(255,255,255,.05);border-radius:14px;padding:16px;font-weight:700;font-size:15px}
+.gr-mods .i{color:var(--lime)}
+.gr-note{color:#a3a9b2;font-size:16px;margin-top:28px}
+@media (max-width:900px){
+  .gr-grid{grid-template-columns:minmax(0,1fr);max-width:600px;margin-inline:auto}
+}
+@media (max-width:560px){
+  .gr-plan,.gr-unit{padding:26px 20px}
+  .gr-biz{padding:18px}
+  .gr-mods{grid-template-columns:1fr}
+  .gr-mods div{flex-direction:row;justify-content:flex-start;align-items:center;padding:13px 16px}
+}
+
 /* ---------- convite ---------- */
 .convite{background:var(--lime);overflow:hidden}
 .convite::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(17,20,24,.1) 1px,transparent 1.4px);background-size:22px 22px}
@@ -1393,6 +1431,47 @@ footer small{flex-basis:100%;font-family:var(--mono);font-size:12px}
         <div class="good">Mais visibilidade, mais clientes, mais relacionamento, mais crescimento.</div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ================= COMECE GRÁTIS ================= -->
+<section class="pad gratis on-dark" id="comece-gratis">
+  <div class="container center">
+    <h2 class="h2 rv">Comece grátis agora mesmo!</h2>
+    <div class="gr-grid" style="text-align:left">
+      <article class="gr-plan rv" aria-labelledby="gr-pro">
+        <h3 id="gr-pro">Pro</h3>
+        <p>Acesso gratuito</p>
+        <div class="gr-price"><b>R$&nbsp;0,00</b><span>por mês</span></div>
+        <p class="gr-grace">15 dias de taxa zero</p>
+        <ul class="gr-list" role="list">
+          <li><svg class="i" data-i="check" aria-hidden="true"></svg>1 unidade inclusa · adicional R$&nbsp;29,90 por criação</li>
+          <li><svg class="i" data-i="check" aria-hidden="true"></svg>Tutores e Agendamentos ilimitados</li>
+          <li><svg class="i" data-i="check" aria-hidden="true"></svg>Petshop: Até 500 produtos por unidade</li>
+          <li><svg class="i" data-i="check" aria-hidden="true"></svg>Farmácia / Hospedagem ilimitada</li>
+          <li><svg class="i" data-i="check" aria-hidden="true"></svg>2 Motores de Crescimento (Rede + Base)</li>
+        </ul>
+        <ul class="gr-terms" role="list">
+          <li>9,5% por venda após a carência</li>
+          <li>30 usuários do sistema</li>
+        </ul>
+        <a class="btn lg" href="https://app.redepetcare.com.br/auth">Criar conta grátis<svg class="i" data-i="arrow" aria-hidden="true"></svg></a>
+      </article>
+      <div class="gr-unit rv" style="--d:1">
+        <h3>1 unidade = 1 negócio.</h3>
+        <p>Uma unidade é uma empresa com <b>endereço e CNPJ próprios</b>, composta por 3 módulos: agendamento, petshop e farmácia.</p>
+        <p>Cada plano já vem com uma quantidade de unidades inclusas para você configurar desde o início. Precisa de mais? Adicione novas unidades por <b>R$&nbsp;29,90 por criação</b>.</p>
+        <div class="gr-biz">
+          <div class="gr-top"><span><svg class="i" data-i="home" aria-hidden="true"></svg></span><div><b>Unidade · Seu negócio pet</b><small>Endereço e CNPJ</small></div></div>
+          <div class="gr-mods">
+            <div><svg class="i" data-i="cal" aria-hidden="true"></svg>Agendamento</div>
+            <div><svg class="i" data-i="cart" aria-hidden="true"></svg>Petshop</div>
+            <div><svg class="i" data-i="pill" aria-hidden="true"></svg>Farmácia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="gr-note rv">Tenha acesso a todos os planos após o seu cadastro na plataforma</p>
   </div>
 </section>
 

@@ -1,6 +1,6 @@
 # Termos de Uso — Rede Pet Care
 
-**Última atualização:** 02/10/2026
+**Última atualização:** 29/12/2026
 
 > ⚠️ **Nota de elaboração:** este documento é a cópia em Markdown do texto
 > publicado na página pública `/termos` (`client/src/pages/termos.tsx`),
@@ -97,30 +97,24 @@ A Plataforma pode alterar, suspender ou descontinuar qualquer ferramenta a qualq
 
 ## 8. Pagamentos, assinaturas e taxas
 
-8.1. **Assinatura de Negócios Pet**: o acesso da conta administradora à Plataforma é cobrado por assinatura recorrente, paga por cartão de crédito e processada por processador de pagamento terceirizado (Asaas). Uma única assinatura por conta vale para todas as unidades da rede. Planos oferecidos nesta data:
+8.1. **Planos de Negócios Pet**: o acesso da conta administradora à Plataforma se dá por um dos dois planos abaixo. O plano Pro não tem mensalidade; o plano Premium é cobrado por assinatura mensal recorrente, paga por cartão de crédito e processada por processador de pagamento terceirizado (Asaas). Um único plano por conta vale para todas as unidades da rede. Planos oferecidos nesta data:
 
-- **Pro Mensal** — R$ 79,00 por mês (1 unidade incluída);
-- **Plus Mensal** — R$ 129,00 por mês (3 unidades incluídas);
-- **Pro VIP** — R$ 1.548,00 por ano (até 3 unidades);
-- **Plus VIP** — R$ 2.388,00 por ano (até 10 unidades).
+- **Pro** — sem mensalidade (R$ 0,00), com taxa de intermediação de 9,5% (1 unidade incluída);
+- **Premium** — R$ 59,00 por mês, com taxa de intermediação de 7%.
 
 Os planos se diferenciam ainda por limites de usuários e de produtos e por recursos exclusivos, indicados na tela de assinatura. Os valores vigentes são sempre os exibidos na Plataforma no momento da contratação.
 
-**Carência de taxa zero.** A partir da contratação, a taxa de intermediação da cláusula 8.2 não incide durante **15 (quinze) dias** nos planos mensais e **365 (trezentos e sessenta e cinco) dias** nos planos VIP.
+**Carência de taxa zero.** A partir da contratação, a taxa de intermediação da cláusula 8.2 não incide durante **15 (quinze) dias**, em ambos os planos.
 
-8.1.1. **Unidades incluídas e unidades adicionais.** Cada plano inclui um número determinado de unidades, indicado na própria Plataforma no momento da contratação. No plano Pro Mensal está incluída **1 (uma) unidade**; no plano Plus Mensal estão incluídas **3 (três) unidades**. É permitido criar unidades além das incluídas, mediante **cobrança adicional de R$ 29,90 por mês por unidade excedente**, informada ao Administrador antes da criação de cada unidade e cobrada por boleto/Pix nos mesmos cortes dos dias 10, 20 e 30 previstos na cláusula 8.2.
+8.1.1. **Unidades incluídas e unidades adicionais.** Cada plano inclui um número determinado de unidades, indicado na própria Plataforma no momento da contratação. No plano Pro está incluída **1 (uma) unidade**. É permitido criar unidades além das incluídas, mediante **cobrança única de R$ 29,90 por criação de cada unidade excedente**, informada ao Administrador antes da criação de cada unidade e cobrada por boleto/Pix nos mesmos cortes dos dias 10, 20 e 30 previstos na cláusula 8.2.
 
-A cobrança por unidade adicional é **mensal e não proporcional aos dias de uso**: a unidade criada em qualquer data do mês gera a cobrança integral daquele mês. Excluída a unidade, a cobrança correspondente é encerrada, **sem devolução proporcional**; caso o boleto do mês já tenha sido emitido, o encerramento produz efeitos a partir do mês seguinte.
+A cobrança por unidade adicional é **única, devida no ato da criação da unidade**, e não se repete mensalmente. A exclusão posterior da unidade **não gera devolução** do valor, e a criação de nova unidade excedente gera nova cobrança.
 
-O **período de carência de taxa zero não alcança** a cobrança por unidade adicional, que tem natureza de assinatura e é devida desde a criação da unidade, inclusive durante o período de testes.
+O **período de carência de taxa zero não alcança** a cobrança por unidade adicional, que não se confunde com a taxa de intermediação e é devida desde a criação da unidade, inclusive durante o período de testes.
 
-8.1.2. **Limite de unidades do plano VIP.** Os planos VIP possuem número máximo de unidades e **não admitem a contratação de unidades adicionais**: **Pro VIP até 3 (três)** e **Plus VIP até 10 (dez)** unidades. Para operar acima desse limite é necessário migrar para o plano mensal da mesma categoria, no qual as unidades excedentes passam a ser cobradas na forma da cláusula 8.1.1. A migração é definitiva: o plano VIP é oferta de primeira contratação e **não pode ser recontratado**.
+8.1.3. **Unidades sem plano ativo.** Enquanto a conta não tiver plano ativo — seja porque o plano foi cancelado e o período pago terminou, seja porque um novo plano foi contratado e o pagamento ainda não foi confirmado —, **todas as unidades da rede ficam suspensas**: nenhum usuário vinculado (administrador, sub-administrador, atendente, médico ou entregador) acessa os módulos de Agendamento, Loja e Cotações, e as unidades deixam de aparecer nas buscas dos tutores. O Administrador continua podendo entrar na Plataforma para contratar um plano. Confirmado o pagamento, as unidades suspensas por esse motivo voltam ao ar automaticamente; as que o Administrador havia desativado por conta própria permanecem desativadas.
 
-8.1.3. **Unidades sem plano ativo.** Enquanto a conta não tiver assinatura ativa — seja porque o plano foi cancelado e o período pago terminou, seja porque um novo plano foi contratado e o pagamento ainda não foi confirmado —, **todas as unidades da rede ficam suspensas**: nenhum usuário vinculado (administrador, sub-administrador, atendente, médico ou entregador) acessa os módulos de Agendamento, Loja e Cotações, e as unidades deixam de aparecer nas buscas dos tutores. O Administrador continua podendo entrar na Plataforma para contratar um plano. Confirmado o pagamento, as unidades suspensas por esse motivo voltam ao ar automaticamente; as que o Administrador havia desativado por conta própria permanecem desativadas.
-
-8.2. **Taxa de intermediação de 5%**: sobre vendas e serviços concluídos (agendamentos atendidos, pedidos entregues, cotações de medicamento entregues e checkouts de hospedagem), incide uma taxa variável de 5%, cobrada mensalmente do Negócio Pet, em 3 ciclos via boleto/Pix nas datas 10, 20 e 30 de cada mês. Quando o total acumulado no corte for inferior a R$ 50,00, não é gerado boleto e o valor é somado ao corte seguinte. Na página de assinatura o Administrador pode acompanhar os valores previstos para pagamento e os boletos gerados.
-
-8.2.2. **Taxa reduzida para o plano VIP.** Superado o período de carência de taxa zero aplicável ao plano VIP, a taxa de intermediação passa a incidir com percentual reduzido de **3%**, em vez dos 5% da cláusula 8.2, como benefício permanente por ter contratado a assinatura do plano VIP. Ao migrar do plano VIP para qualquer outro plano, o percentual reduzido deixa de se aplicar às vendas e serviços concluídos a partir da troca, retomando o percentual padrão de 5% previsto na cláusula 8.2.
+8.2. **Taxa de intermediação de 9,5% (Pro) ou 7% (Premium)**: sobre vendas e serviços concluídos (agendamentos atendidos, pedidos entregues, cotações de medicamento entregues e checkouts de hospedagem), incide uma taxa variável de **9,5% no plano Pro** e de **7% no plano Premium**, cobrada mensalmente do Negócio Pet, em 3 ciclos via boleto/Pix nas datas 10, 20 e 30 de cada mês. Quando o total acumulado no corte for inferior a R$ 50,00, não é gerado boleto e o valor é somado ao corte seguinte. Na página de assinatura o Administrador pode acompanhar os valores previstos para pagamento e os boletos gerados.
 
 8.3. **Assinatura do tutor (Pet Plus+)**: opcional, cobrada via Stripe, habilita recursos adicionais ao tutor na Plataforma. É oferecida em dois planos:
 
@@ -137,25 +131,23 @@ Os valores vigentes são sempre os exibidos na tela de assinatura dentro da Plat
 
 ### 8.8. Cancelamento de plano
 
-8.8.0. **Direito de arrependimento — 15 dias, para todos os planos.** O cancelamento solicitado **em até 15 (quinze) dias da contratação** é **imediato** e dá direito à **devolução integral** dos valores já pagos da assinatura, processada pelo mesmo meio de pagamento utilizado. A regra vale **igualmente para os planos mensais e para os planos anuais (VIP)**, sem distinção. O acesso é encerrado no ato do cancelamento.
+8.8.0. **Direito de arrependimento — 15 dias.** O cancelamento solicitado **em até 15 (quinze) dias da contratação** é **imediato** e dá direito à **devolução integral** dos valores já pagos da assinatura, processada pelo mesmo meio de pagamento utilizado. O acesso é encerrado no ato do cancelamento.
 
-**Passados os 15 dias, não há estorno** — nem total nem parcial, em nenhum plano. O que muda é apenas até quando o acesso permanece disponível, conforme as cláusulas 8.8.1 (mensal) e 8.8.2 (anual).
+**Passados os 15 dias, não há estorno** — nem total nem parcial. O acesso permanece disponível até o fim do mês já pago, conforme a cláusula 8.8.1.
 
 A devolução da cláusula 8.8.0 alcança **apenas a assinatura**: as taxas de intermediação e as cobranças por unidade adicional já incorridas permanecem devidas, na forma das cláusulas 8.8.3 e 8.8.5.1.
 
-8.8.1. **Planos mensais — vigência até o fim do mês pago.** Passados os 15 dias da cláusula 8.8.0, o cancelamento pode ser solicitado a qualquer momento pelo próprio Administrador, dentro da Plataforma, e é **automático**: a recorrência é interrompida e nenhuma nova cobrança de assinatura é gerada a partir de então. **O acesso permanece ativo até o fim da vigência do mês já pago**, encerrando-se nessa data, **sem estorno** e sem devolução proporcional dos dias não utilizados.
+8.8.1. **Plano Premium — vigência até o fim do mês pago.** Passados os 15 dias da cláusula 8.8.0, o cancelamento pode ser solicitado a qualquer momento pelo próprio Administrador, dentro da Plataforma, e é **automático**: a recorrência é interrompida e nenhuma nova cobrança de assinatura é gerada a partir de então. **O acesso permanece ativo até o fim da vigência do mês já pago**, encerrando-se nessa data, **sem estorno** e sem devolução proporcional dos dias não utilizados.
 
-8.8.2. **Planos anuais (VIP) — vigência até o fim do ano contratado.** Passados os 15 dias da cláusula 8.8.0, os planos anuais — atualmente o **plano VIP** — **não admitem cancelamento antecipado com estorno, total ou parcial**, por serem contratados por prazo determinado, com condição comercial vinculada ao compromisso anual. O Administrador pode solicitar o encerramento a qualquer momento, mas a assinatura permanecerá ativa — **e o acesso disponível — até o fim da vigência anual contratada**, quando então não haverá renovação automática. Não há devolução dos valores já pagos nem crédito por período não utilizado.
+A data exata em que o acesso se encerra é exibida na própria tela de assinatura assim que o cancelamento é confirmado.
 
-Em ambos os casos, a data exata em que o acesso se encerra é exibida na própria tela de assinatura assim que o cancelamento é confirmado.
+8.8.3. **Taxas de intermediação em aberto.** O cancelamento do plano **não extingue nem dispensa** as taxas de intermediação previstas na cláusula 8.2. Como a taxa incide sobre cada atividade concluída (agendamento atendido, pedido ou cotação entregue, checkout de hospedagem) e é consolidada em boletos/Pix nos cortes dos dias 10, 20 e 30, **as atividades concluídas até a data do cancelamento continuam sendo faturadas no corte seguinte, ainda que o plano já esteja encerrado**. É possível, portanto, que o Negócio Pet receba um ou mais boletos após o cancelamento, referentes ao período em que a conta esteve ativa.
 
-8.8.3. **Taxas de intermediação em aberto.** O cancelamento do plano **não extingue nem dispensa** as taxas de intermediação previstas na cláusula 8.2 (ou 8.2.2, para quem estiver no plano VIP). Como a taxa incide sobre cada atividade concluída (agendamento atendido, pedido ou cotação entregue, checkout de hospedagem) e é consolidada em boletos/Pix nos cortes dos dias 10, 20 e 30, **as atividades concluídas até a data do cancelamento continuam sendo faturadas no corte seguinte, ainda que a assinatura já esteja encerrada**. É possível, portanto, que o Negócio Pet receba um ou mais boletos após o cancelamento, referentes ao período em que a conta esteve ativa.
-
-8.8.4. O Administrador é responsável pelo **pagamento integral desses boletos**, mesmo após o encerramento do plano. Boleto de taxa que permanecer em aberto por **30 (trinta) dias ou mais** a partir da sua emissão **suspende as unidades da rede** (na forma da cláusula 8.1.3), ainda que a assinatura esteja ativa, e **impede a contratação de novo plano** até a quitação. Pago o boleto, as unidades voltam ao ar automaticamente. Boletos não pagos poderão, ainda, ser cobrados pelos meios legais cabíveis.
+8.8.4. O Administrador é responsável pelo **pagamento integral desses boletos**, mesmo após o encerramento do plano. Boleto de taxa que permanecer em aberto por **30 (trinta) dias ou mais** a partir da sua emissão **suspende as unidades da rede** (na forma da cláusula 8.1.3), ainda que o plano esteja ativo, e **impede a contratação de novo plano** até a quitação. Pago o boleto, as unidades voltam ao ar automaticamente. Boletos não pagos poderão, ainda, ser cobrados pelos meios legais cabíveis.
 
 8.8.5. O Administrador pode consultar, na página de assinatura, os valores de taxa já acumulados e ainda não faturados antes de confirmar o cancelamento.
 
-8.8.5.1. **Unidades adicionais em aberto.** A cobrança por unidade adicional da cláusula 8.1.1 segue a mesma regra das taxas: o cancelamento do plano **não extingue** os valores do mês corrente ainda não faturados, que continuam sendo consolidados no corte seguinte. A cobrança deixa de ser gerada a partir do encerramento do acesso, sem devolução proporcional do mês em curso.
+8.8.5.1. **Unidades adicionais em aberto.** A cobrança por unidade adicional da cláusula 8.1.1 segue a mesma regra das taxas: o cancelamento do plano **não extingue** os valores de unidades já criadas e ainda não faturados, que continuam sendo consolidados no corte seguinte, sem devolução dos valores já pagos.
 
 8.8.7. **Assinatura do tutor (Pet Plus+).** O cancelamento é feito pelo próprio tutor na Plataforma e segue regra própria: **até 15 dias da contratação**, o cancelamento é imediato e o valor pago é **integralmente devolvido**; **após 15 dias**, não há reembolso e a assinatura permanece ativa até o fim do período contratado (mês ou ano), sem renovação automática em seguida. O cancelamento pode exigir a desativação prévia de co-gestores e a redução de assinaturas recorrentes ativas, conforme indicado na própria tela.
 
